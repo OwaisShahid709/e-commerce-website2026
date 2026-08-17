@@ -1,0 +1,304 @@
+*{
+margin: 0%;
+padding: 0%;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar{
+    background-color: rgb(187, 125, 128);
+width: 100%;
+height: 60px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.navbar > img{
+width:130px;
+height: 130px;
+cursor: pointer;
+}
+
+span >i{
+margin:4px;
+cursor: pointer;
+}
+
+.profile >:hover{
+ background-color:rgb(19, 17, 17);
+color: rgb(253, 249, 249);
+padding: 5px 5px;
+border-radius: 50px; }
+
+.profile{
+color: black;
+margin-right:40px ;
+ }
+
+.box1{
+    /* font-size: large; */
+    font-weight: bold;
+padding-right: 5%;
+color:black;
+cursor: pointer;
+ }
+
+.box1 > :hover{
+/* border-bottom: 1px solid white; */
+color: white;
+}
+
+.hero{
+width: 100%;
+height: 590px;
+overflow: hidden;
+}
+
+.p1{
+color: black;
+text-shadow: 3px 1px 4px rgb(100, 90, 91);
+font-size: xx-large;
+font-weight: bolder;
+text-align: center;
+}
+
+.MainDiv{
+    
+display: flex;
+align-items: center;
+justify-content: space-around;
+flex-wrap: wrap;
+}
+
+.MainDiv >:hover{
+/* box-shadow: 2px 2px 25px black; */
+box-shadow: 2px 2px 30px rgb(187, 125, 128);
+/* outline: 1px solid rgb(184, 147, 149); */
+}
+
+
+.Cardbox{
+/* border: 1px solid black; */
+width: 270px;
+min-height: 379px;
+margin-top: 10px;
+margin-bottom: 10px;
+padding: 5px;
+}
+
+.Cardbox >img{
+width: 250px;
+height: 240px;
+margin-left: 5px;
+}
+
+.Parfume{
+ margin-left: 5px;
+ font-size: medium;
+ font-weight: bold;
+}
+
+.price{
+    color: orangered;
+font-size: medium;
+font-weight: bold;
+margin-top: 5px;
+margin-left: 5px;
+
+}
+
+.oldprice{
+    color:gray;
+margin-top: 5px;
+margin-left: 5px;
+font-size: small;
+text-decoration: line-through;
+}
+
+.ButtonDiv{
+display: flex;
+justify-content: center;
+}
+
+.button1{
+background-color:rgb(0, 0, 0); ;
+color: white;
+font-weight: bold;
+padding: 10px;
+border: none;
+margin: 20px 20px;  
+width: 110px;
+margin: 6px;
+cursor: pointer;
+border-radius: 10px;
+}
+
+.ButtonDiv >:hover{
+background-color: rgb(187, 125, 128);
+outline: 1px solid rgb(139, 83, 86);
+box-shadow: 2px 2px 30px rgb(187, 125, 128);
+}
+
+footer{
+width: 100%;
+background-color: rgb(187, 125, 128);
+color: black;
+min-height :100%;
+display: flex;
+justify-content: space-around;
+align-items: center;
+} 
+
+.footer > img{
+/* width:190px; */
+height: 150px;
+}
+
+.footer2 >p{
+font-size: large; 
+font-weight: bold;
+margin-bottom: 10px;
+}
+
+.footer2 >a{
+color:white;
+text-decoration: none;
+font-weight: 600;
+display: flex;
+flex-direction: column;
+}
+
+.footer3 >p{
+font-size: large; 
+font-weight: bold;
+margin-bottom: 10px;
+}
+
+.footer3{
+display: flex;
+flex-direction: column;
+}
+
+.footer3 >span{
+color: white; 
+font-size: medium;
+font-weight: 600;
+cursor: pointer;
+}
+
+.footer4 >p{
+font-size: large;
+font-weight: bold;
+margin-top: 10px;
+}
+
+.footer4 >img{
+margin-top: 10px;
+    width: 30px;
+height: 30px;
+cursor: pointer;
+} 
+
+.whatsappicon{
+width: 50px;
+height: 50px;
+}
+
+.whatsappicon{
+position: fixed;
+right: 10px;
+bottom: 40px;
+cursor: pointer;
+}
+
+@media screen and (min-width: 601px) and (max-width:1024px) {
+
+.box1{
+display: none;
+}
+
+
+.hero{
+width: 100%;
+height: 540px;
+
+}
+    
+.Cardbox{
+width: 250px;
+min-height: 279px;
+margin-top: 8px;
+margin-bottom: 8px;
+padding: 3px;
+}
+
+.footer2 {
+display: none;
+}
+
+.footer3{
+    display: none;
+}
+}
+
+@media screen and (max-width: 600px){
+
+.navbar{
+height: 35px;
+
+}
+
+.box1{
+display: none;
+}
+
+.hero{
+width: 100%;
+height: 350px;
+ }
+
+.Cardbox{
+width: 220px;
+min-height: 220px;
+margin-top: 5px;
+margin-bottom: 5px;
+padding: 3px;
+}
+
+
+.Cardbox >img{
+width: 190px;
+height: 190px;
+margin-left: 7px;
+}
+
+.footer2{
+   display: none; 
+}
+
+.footer3{
+    display: none;
+ justify-content: center;
+ align-items: center;
+}
+
+.p1{
+    margin-top: 10px;
+font-size: medium;
+text-align: center;
+
+
+}
+
+
+
+
+}
+
+
+
+
+
+
+
+
